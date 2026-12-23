@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./name-typing-clean.gif" alt="Simer Arora" width="590" />
+<img src="./name-typing.gif" alt="Simer Arora" width="590" />
 
 **Talent Acquisition | Technical &amp; GTM Hiring | TA Transformation**
 
