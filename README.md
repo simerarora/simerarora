@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src="./assets/name-typing.gif" alt="Simer Arora" width="590" />
+<img src="./name-typing.gif" alt="Simer Arora" width="590" />
 
 **Talent Acquisition | Technical &amp; GTM Hiring | TA Transformation**
 
 9+ years of experience · Engineering, HFT &amp; Quant, AI/ML, Product and Leadership Hiring
 
-<a href="https://www.linkedin.com/in/simerarora/"><img src="./assets/contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
-<a href="mailto:simerarora.001@gmail.com"><img src="./assets/contact/email.png" alt="Email" width="138" height="38"></a>
-<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/"><img src="./assets/contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
-<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/#contact"><img src="./assets/contact/resume.png" alt="Resume / CV (download via portfolio)" width="138" height="38"></a>
+<a href="https://www.linkedin.com/in/simerarora/"><img src="./contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
+<a href="mailto:simerarora.001@gmail.com"><img src="./contact/email.png" alt="Email" width="138" height="38"></a>
+<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/"><img src="./contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
+<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/#contact"><img src="./contact/resume.png" alt="Resume / CV (download via portfolio)" width="138" height="38"></a>
 
 </div>
 
 ---
 
-## <img src="./assets/bird.gif" width="30" alt="" /> About Me
+## <img src="./bird.gif" width="30" alt="" /> About Me
 
 <p align="center">
-  <img src="./assets/talent-at-work.gif" width="360" alt="Animated illustration of a talent acquisition professional working on a laptop while candidate, hiring pipeline, task and project cards move around him." />
+  <img src="./talent-at-work.gif" width="360" alt="Animated illustration of a talent acquisition professional working on a laptop while candidate, hiring pipeline, task and project cards move around him." />
 </p>
 
 I'm a Talent Acquisition professional with 9+ years of experience across enterprise technology, financial technology, digital transformation and global recruitment programs. My work spans building talent pipelines for specialist roles, leading recruiting teams and partnering with business leaders on workforce planning and hiring strategy.
@@ -111,16 +111,16 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./assets/tools/icims.png" alt="iCIMS logo" width="66" height="53"><br><b>iCIMS</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/greenhouse.png" alt="Greenhouse logo" width="66" height="53"><br><b>Greenhouse</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/smartrecruiters.png" alt="SmartRecruiters logo" width="66" height="53"><br><b>SmartRecruiters</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/lever.png" alt="Lever logo" width="66" height="53"><br><b>Lever</b></td>
+    <td align="center" width="25%"><img src="./tools/icims.png" alt="iCIMS logo" width="66" height="53"><br><b>iCIMS</b></td>
+    <td align="center" width="25%"><img src="./tools/greenhouse.png" alt="Greenhouse logo" width="66" height="53"><br><b>Greenhouse</b></td>
+    <td align="center" width="25%"><img src="./tools/smartrecruiters.png" alt="SmartRecruiters logo" width="66" height="53"><br><b>SmartRecruiters</b></td>
+    <td align="center" width="25%"><img src="./tools/lever.png" alt="Lever logo" width="66" height="53"><br><b>Lever</b></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="./assets/tools/workday.png" alt="Workday logo" width="66" height="53"><br><b>Workday</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/pcrecruiter.png" alt="PCRecruiter logo" width="66" height="53"><br><b>PCRecruiter</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/jobdiva.png" alt="JobDiva logo" width="66" height="53"><br><b>JobDiva</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/zwayam.png" alt="Zwayam logo" width="66" height="53"><br><b>Zwayam</b></td>
+    <td align="center" width="25%"><img src="./tools/workday.png" alt="Workday logo" width="66" height="53"><br><b>Workday</b></td>
+    <td align="center" width="25%"><img src="./tools/pcrecruiter.png" alt="PCRecruiter logo" width="66" height="53"><br><b>PCRecruiter</b></td>
+    <td align="center" width="25%"><img src="./tools/jobdiva.png" alt="JobDiva logo" width="66" height="53"><br><b>JobDiva</b></td>
+    <td align="center" width="25%"><img src="./tools/zwayam.png" alt="Zwayam logo" width="66" height="53"><br><b>Zwayam</b></td>
   </tr>
 </table>
 
@@ -128,16 +128,16 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./assets/tools/linkedin.png" alt="LinkedIn Recruiter logo" width="66" height="53"><br><b>LinkedIn Recruiter</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/naukri.png" alt="Naukri logo" width="66" height="53"><br><b>Naukri</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/indeed.png" alt="Indeed logo" width="66" height="53"><br><b>Indeed</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/github.png" alt="GitHub logo" width="66" height="53"><br><b>GitHub</b></td>
+    <td align="center" width="25%"><img src="./tools/linkedin.png" alt="LinkedIn Recruiter logo" width="66" height="53"><br><b>LinkedIn Recruiter</b></td>
+    <td align="center" width="25%"><img src="./tools/naukri.png" alt="Naukri logo" width="66" height="53"><br><b>Naukri</b></td>
+    <td align="center" width="25%"><img src="./tools/indeed.png" alt="Indeed logo" width="66" height="53"><br><b>Indeed</b></td>
+    <td align="center" width="25%"><img src="./tools/github.png" alt="GitHub logo" width="66" height="53"><br><b>GitHub</b></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="./assets/tools/stackoverflow.png" alt="Stack Overflow logo" width="66" height="53"><br><b>Stack Overflow</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/wellfound.png" alt="Wellfound logo" width="66" height="53"><br><b>Wellfound</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/reddit.png" alt="Reddit logo" width="66" height="53"><br><b>Reddit</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/researchgate.png" alt="ResearchGate logo" width="66" height="53"><br><b>ResearchGate</b></td>
+    <td align="center" width="25%"><img src="./tools/stackoverflow.png" alt="Stack Overflow logo" width="66" height="53"><br><b>Stack Overflow</b></td>
+    <td align="center" width="25%"><img src="./tools/wellfound.png" alt="Wellfound logo" width="66" height="53"><br><b>Wellfound</b></td>
+    <td align="center" width="25%"><img src="./tools/reddit.png" alt="Reddit logo" width="66" height="53"><br><b>Reddit</b></td>
+    <td align="center" width="25%"><img src="./tools/researchgate.png" alt="ResearchGate logo" width="66" height="53"><br><b>ResearchGate</b></td>
   </tr>
 </table>
 
@@ -145,16 +145,16 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./assets/tools/chatgpt.png" alt="ChatGPT logo" width="66" height="53"><br><b>ChatGPT</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/claude.png" alt="Claude logo" width="66" height="53"><br><b>Claude</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/gemini.png" alt="Gemini logo" width="66" height="53"><br><b>Gemini</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/copilot.png" alt="Microsoft Copilot logo" width="66" height="53"><br><b>Microsoft Copilot</b></td>
+    <td align="center" width="25%"><img src="./tools/chatgpt.png" alt="ChatGPT logo" width="66" height="53"><br><b>ChatGPT</b></td>
+    <td align="center" width="25%"><img src="./tools/claude.png" alt="Claude logo" width="66" height="53"><br><b>Claude</b></td>
+    <td align="center" width="25%"><img src="./tools/gemini.png" alt="Gemini logo" width="66" height="53"><br><b>Gemini</b></td>
+    <td align="center" width="25%"><img src="./tools/copilot.png" alt="Microsoft Copilot logo" width="66" height="53"><br><b>Microsoft Copilot</b></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="./assets/tools/perplexity.png" alt="Perplexity logo" width="66" height="53"><br><b>Perplexity</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/hireez.png" alt="hireEZ logo" width="66" height="53"><br><b>hireEZ</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/seekout.png" alt="SeekOut logo" width="66" height="53"><br><b>SeekOut</b></td>
-    <td align="center" width="25%"><img src="./assets/tools/skillate.png" alt="Skillate logo" width="66" height="53"><br><b>Skillate</b></td>
+    <td align="center" width="25%"><img src="./tools/perplexity.png" alt="Perplexity logo" width="66" height="53"><br><b>Perplexity</b></td>
+    <td align="center" width="25%"><img src="./tools/hireez.png" alt="hireEZ logo" width="66" height="53"><br><b>hireEZ</b></td>
+    <td align="center" width="25%"><img src="./tools/seekout.png" alt="SeekOut logo" width="66" height="53"><br><b>SeekOut</b></td>
+    <td align="center" width="25%"><img src="./tools/skillate.png" alt="Skillate logo" width="66" height="53"><br><b>Skillate</b></td>
   </tr>
 </table>
 
@@ -162,19 +162,19 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="./assets/tools/hackerrank.png" alt="HackerRank logo" width="66" height="53"><br><b>HackerRank</b></td>
-    <td align="center" width="33%"><img src="./assets/tools/codility.png" alt="Codility logo" width="66" height="53"><br><b>Codility</b></td>
-    <td align="center" width="33%"><img src="./assets/tools/shl.png" alt="SHL logo" width="66" height="53"><br><b>SHL</b></td>
+    <td align="center" width="33%"><img src="./tools/hackerrank.png" alt="HackerRank logo" width="66" height="53"><br><b>HackerRank</b></td>
+    <td align="center" width="33%"><img src="./tools/codility.png" alt="Codility logo" width="66" height="53"><br><b>Codility</b></td>
+    <td align="center" width="33%"><img src="./tools/shl.png" alt="SHL logo" width="66" height="53"><br><b>SHL</b></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><img src="./assets/tools/pymetrics.png" alt="Pymetrics logo" width="66" height="53"><br><b>Pymetrics</b></td>
-    <td align="center" width="33%"><img src="./assets/tools/excel.png" alt="Excel logo" width="66" height="53"><br><b>Excel</b></td>
-    <td align="center" width="33%"><img src="./assets/tools/powerbi.png" alt="Power BI logo" width="66" height="53"><br><b>Power BI</b></td>
+    <td align="center" width="33%"><img src="./tools/pymetrics.png" alt="Pymetrics logo" width="66" height="53"><br><b>Pymetrics</b></td>
+    <td align="center" width="33%"><img src="./tools/excel.png" alt="Excel logo" width="66" height="53"><br><b>Excel</b></td>
+    <td align="center" width="33%"><img src="./tools/powerbi.png" alt="Power BI logo" width="66" height="53"><br><b>Power BI</b></td>
   </tr>
   <tr>
-    <td align="center" width="33%"><img src="./assets/tools/hireright.png" alt="HireRight logo" width="66" height="53"><br><b>HireRight</b></td>
-    <td align="center" width="33%"><img src="./assets/tools/goodtime.png" alt="GoodTime logo" width="66" height="53"><br><b>GoodTime</b></td>
-    <td align="center" width="33%"><img src="./assets/tools/calendly.png" alt="Calendly logo" width="66" height="53"><br><b>Calendly</b></td>
+    <td align="center" width="33%"><img src="./tools/hireright.png" alt="HireRight logo" width="66" height="53"><br><b>HireRight</b></td>
+    <td align="center" width="33%"><img src="./tools/goodtime.png" alt="GoodTime logo" width="66" height="53"><br><b>GoodTime</b></td>
+    <td align="center" width="33%"><img src="./tools/calendly.png" alt="Calendly logo" width="66" height="53"><br><b>Calendly</b></td>
   </tr>
 </table>
 
@@ -195,9 +195,9 @@ I welcome conversations about technical and GTM hiring, talent acquisition leade
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/simerarora/"><img src="./assets/contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
-<a href="mailto:simerarora.001@gmail.com"><img src="./assets/contact/email.png" alt="Email" width="138" height="38"></a>
-<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/"><img src="./assets/contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
-<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/#contact"><img src="./assets/contact/resume.png" alt="Resume / CV (download via portfolio)" width="138" height="38"></a>
+<a href="https://www.linkedin.com/in/simerarora/"><img src="./contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
+<a href="mailto:simerarora.001@gmail.com"><img src="./contact/email.png" alt="Email" width="138" height="38"></a>
+<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/"><img src="./contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
+<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/#contact"><img src="./contact/resume.png" alt="Resume / CV (download via portfolio)" width="138" height="38"></a>
 
 </div>
