@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./name-typing.gif" alt="Simer Arora" width="590" />
+<img src="./name-typing-clean.gif" alt="Simer Arora" width="590" />
 
 **Talent Acquisition | Technical &amp; GTM Hiring | TA Transformation**
 
@@ -9,7 +9,7 @@
 <a href="https://www.linkedin.com/in/simerarora/"><img src="./contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
 <a href="mailto:simerarora.001@gmail.com"><img src="./contact/email.png" alt="Email" width="138" height="38"></a>
 <a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/"><img src="./contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
-<a href="https://github.com/simerarora/simerarora/blob/main/Simer-Arora-CV.pdf"><img src="./contact/resume.png" alt="Resume / CV (PDF)" width="138" height="38"></a>
+<a href="https://simerarora.github.io/simerarora/Simer-Arora-CV.pdf"><img src="./contact/resume.png" alt="Resume / CV (PDF)" width="138" height="38"></a>
 
 </div>
 
@@ -192,6 +192,6 @@ I welcome conversations about technical and GTM hiring, talent acquisition leade
 <a href="https://www.linkedin.com/in/simerarora/"><img src="./contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
 <a href="mailto:simerarora.001@gmail.com"><img src="./contact/email.png" alt="Email" width="138" height="38"></a>
 <a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/"><img src="./contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
-<a href="https://github.com/simerarora/simerarora/blob/main/Simer-Arora-CV.pdf"><img src="./contact/resume.png" alt="Resume / CV (PDF)" width="138" height="38"></a>
+<a href="https://simerarora.github.io/simerarora/Simer-Arora-CV.pdf"><img src="./contact/resume.png" alt="Resume / CV (PDF)" width="138" height="38"></a>
 
 </div>
