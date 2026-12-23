@@ -4,12 +4,12 @@
 
 **Talent Acquisition | Technical &amp; GTM Hiring | TA Transformation**
 
-9+ years of experience · Engineering, HFT &amp; Quant, AI/ML, Product and Leadership Hiring
+9+ years of experience · Engineering, HFT &amp; Quant, AI/ML, Product, GTM and Leadership Hiring
 
 <a href="https://www.linkedin.com/in/simerarora/"><img src="./contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
 <a href="mailto:simerarora.001@gmail.com"><img src="./contact/email.png" alt="Email" width="138" height="38"></a>
 <a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/"><img src="./contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
-<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/#contact"><img src="./contact/resume.png" alt="Resume / CV (download via portfolio)" width="138" height="38"></a>
+<a href="https://github.com/simerarora/simerarora/blob/main/Simer-Arora-CV.pdf"><img src="./contact/resume.png" alt="Resume / CV (PDF)" width="138" height="38"></a>
 
 </div>
 
@@ -30,12 +30,16 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 - **Recruitment leadership:** Team management, early-career programs, inclusive hiring and stakeholder management.
 - **TA transformation:** ATS migration, workflow standardization, recruitment analytics and AI-assisted assessment.
 
-## 📈 Hiring Impact
+## 📈 Business Impact by Organization
 
-| Publicis Sapient | ION Trading | Early-career programs | ARIA AI |
-|:---:|:---:|:---:|:---:|
-| **60+** roles closed | **400+** lateral hires | **600+** graduates and **175+** interns | **700+** candidate assessments |
-| 95% SLA adherence | 9-member TA team | 96% offer-to-joining | 80% alignment with human evaluation |
+| Publicis Sapient | ION Trading | Walmart Global Tech | TekSearch |
+| :--- | :--- | :--- | :--- |
+| **60+ roles closed**<br>Engineering, Data, Cloud &amp; GTM | **400+ lateral hires**<br>Engineering, HFT, AI/ML, Product &amp; GTM | **75+ Engineering &amp; GTM hires** in six months | **400+ roles closed** across India, the US and Canada |
+| **95% SLA adherence**<br>20% reduction in time-to-fill; 15% improvement in offer acceptance | **9-member TA team**<br>600+ graduates and 175+ interns; 96% offer-to-joining | **GCC expansion**<br>Scaled Engineering, Data, Cloud, Cybersecurity and GTM teams | **Founding recruiter**<br>Built the recruitment function from the ground up with the CEO and COO |
+| **ARIA AI**<br>700+ candidate assessments; 80% alignment with human evaluations | **LDP &amp; CCP**<br>Designed and delivered large-scale graduate and internship hiring programs | **Recruitment analytics**<br>Built delivery dashboards for pipeline health, SLA and diversity | **Global talent delivery**<br>Established specialist hiring pipelines for Fortune 500 and enterprise accounts |
+| **ATS migration:** SmartRecruiters → iCIMS<br>**SPRING &amp; RAINBOW:** return-to-work and internship programs; 18% increase in mid-career women hiring through SPRING | **ATS migration:** Lever → Greenhouse<br>**Spectrum:** structured inclusive hiring; diversity hiring improved from 12% to 30% | **High-volume hiring**<br>Supported critical lateral hiring and stakeholder management during GCC growth | **Hiring strategy**<br>Built workforce plans and recruited across niche technical, quantitative and GTM functions |
+
+**SnapFind:** Reduced talent discovery time by 30% through advanced sourcing and non-traditional talent communities, supporting global Engineering, AI/ML, Data and Cloud hiring.
 
 ## 💼 Professional Experience
 
@@ -45,8 +49,8 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 - **Hiring delivery:** Closed 60+ Engineering, Data, Cloud and GTM roles across retail and digital transformation programs; maintained 95% SLA adherence and reduced average time-to-fill by 20%.
 - **Business partnership:** Worked with hiring managers and business leaders on role intake, workforce plans, hiring priorities, evaluation criteria and compensation alignment.
 - **Offer management:** Improved offer acceptance by 15% through structured negotiation and compensation benchmarking.
-- **Inclusive hiring:** Supported the SPRING return-to-work program and RAINBOW internship program, increasing mid-career women hiring by 18%.
-- **ATS transformation:** Contributed to the SmartRecruiters-to-iCIMS migration through workflow alignment, data validation and stakeholder enablement; authored a TA playbook to standardize recruitment practices.
+- **Inclusive hiring:** Increased mid-career women hiring by 18% through the SPRING return-to-work program and strengthened early-career diversity pipelines through the RAINBOW internship program.
+- **ATS transformation:** Drove SmartRecruiters-to-iCIMS migration activities through workflow alignment, data validation and stakeholder enablement; authored a TA playbook to standardize recruitment practices.
 - **AI innovation:** Pitched and delivered the ARIA AI recruitment initiative, validating 700+ candidate assessments with 80% alignment against human evaluations.
 
 ### SnapFind — Lead Recruiter
@@ -64,7 +68,7 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 - **Scale &amp; specialist hiring:** Closed 400+ lateral hires in India for ION ProServe, across Engineering, HFT, Quant, AI/ML, Data, Cloud, Cybersecurity, Product and commercial roles.
 - **Strategic partnership:** Advised TA leaders, HRBPs and business heads on Director/AVP/VP searches, hiring roadmaps, market availability, compensation and global stakeholder updates.
 - **Talent programs:** Designed and delivered the Leadership Development Program and Campus Connect Program, hiring 600+ graduates and 175+ interns with 96% offer-to-joining conversion.
-- **Diversity hiring:** Built targeted DEI sourcing strategies, increasing diversity hiring from 12% to 30%; managed university partnerships, referrals and employer branding.
+- **Diversity hiring:** Built the Spectrum inclusive hiring program and targeted DEI sourcing strategies, increasing diversity hiring from 12% to 30%; managed university partnerships, referrals and employer branding.
 - **ATS migration:** Led the Lever-to-Greenhouse transition, including data cleanup, field mapping, hiring workflow redesign and reporting improvements.
 - **GTM hiring:** Evaluated commercial candidates against quota attainment, pipeline generation, sales-cycle complexity, ACV, closing experience and OTE.
 
@@ -111,16 +115,14 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./tools/icims.png" alt="iCIMS logo" width="66" height="53"><br><b>iCIMS</b></td>
-    <td align="center" width="25%"><img src="./tools/greenhouse.png" alt="Greenhouse logo" width="66" height="53"><br><b>Greenhouse</b></td>
-    <td align="center" width="25%"><img src="./tools/smartrecruiters.png" alt="SmartRecruiters logo" width="66" height="53"><br><b>SmartRecruiters</b></td>
-    <td align="center" width="25%"><img src="./tools/lever.png" alt="Lever logo" width="66" height="53"><br><b>Lever</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="./tools/workday.png" alt="Workday logo" width="66" height="53"><br><b>Workday</b></td>
-    <td align="center" width="25%"><img src="./tools/pcrecruiter.png" alt="PCRecruiter logo" width="66" height="53"><br><b>PCRecruiter</b></td>
-    <td align="center" width="25%"><img src="./tools/jobdiva.png" alt="JobDiva logo" width="66" height="53"><br><b>JobDiva</b></td>
-    <td align="center" width="25%"><img src="./tools/zwayam.png" alt="Zwayam logo" width="66" height="53"><br><b>Zwayam</b></td>
+    <td align="center" valign="top"><img src="./tools/icims.png" alt="iCIMS logo" width="56" height="45"><br><sub><b>iCIMS</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/greenhouse.png" alt="Greenhouse logo" width="56" height="45"><br><sub><b>Greenhouse</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/smartrecruiters.png" alt="SmartRecruiters logo" width="56" height="45"><br><sub><b>SmartRecruiters</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/lever.png" alt="Lever logo" width="56" height="45"><br><sub><b>Lever</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/workday.png" alt="Workday logo" width="56" height="45"><br><sub><b>Workday</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/pcrecruiter.png" alt="PCRecruiter logo" width="56" height="45"><br><sub><b>PCRecruiter</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/jobdiva.png" alt="JobDiva logo" width="56" height="45"><br><sub><b>JobDiva</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/zwayam.png" alt="Zwayam logo" width="56" height="45"><br><sub><b>Zwayam</b></sub></td>
   </tr>
 </table>
 
@@ -128,16 +130,14 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./tools/linkedin.png" alt="LinkedIn Recruiter logo" width="66" height="53"><br><b>LinkedIn Recruiter</b></td>
-    <td align="center" width="25%"><img src="./tools/naukri.png" alt="Naukri logo" width="66" height="53"><br><b>Naukri</b></td>
-    <td align="center" width="25%"><img src="./tools/indeed.png" alt="Indeed logo" width="66" height="53"><br><b>Indeed</b></td>
-    <td align="center" width="25%"><img src="./tools/github.png" alt="GitHub logo" width="66" height="53"><br><b>GitHub</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="./tools/stackoverflow.png" alt="Stack Overflow logo" width="66" height="53"><br><b>Stack Overflow</b></td>
-    <td align="center" width="25%"><img src="./tools/wellfound.png" alt="Wellfound logo" width="66" height="53"><br><b>Wellfound</b></td>
-    <td align="center" width="25%"><img src="./tools/reddit.png" alt="Reddit logo" width="66" height="53"><br><b>Reddit</b></td>
-    <td align="center" width="25%"><img src="./tools/researchgate.png" alt="ResearchGate logo" width="66" height="53"><br><b>ResearchGate</b></td>
+    <td align="center" valign="top"><img src="./tools/linkedin.png" alt="LinkedIn Recruiter logo" width="56" height="45"><br><sub><b>LinkedIn<br>Recruiter</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/naukri.png" alt="Naukri logo" width="56" height="45"><br><sub><b>Naukri</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/indeed.png" alt="Indeed logo" width="56" height="45"><br><sub><b>Indeed</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/github.png" alt="GitHub logo" width="56" height="45"><br><sub><b>GitHub</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/stackoverflow.png" alt="Stack Overflow logo" width="56" height="45"><br><sub><b>Stack<br>Overflow</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/wellfound.png" alt="Wellfound logo" width="56" height="45"><br><sub><b>Wellfound</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/reddit.png" alt="Reddit logo" width="56" height="45"><br><sub><b>Reddit</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/researchgate.png" alt="ResearchGate logo" width="56" height="45"><br><sub><b>ResearchGate</b></sub></td>
   </tr>
 </table>
 
@@ -145,16 +145,14 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="./tools/chatgpt.png" alt="ChatGPT logo" width="66" height="53"><br><b>ChatGPT</b></td>
-    <td align="center" width="25%"><img src="./tools/claude.png" alt="Claude logo" width="66" height="53"><br><b>Claude</b></td>
-    <td align="center" width="25%"><img src="./tools/gemini.png" alt="Gemini logo" width="66" height="53"><br><b>Gemini</b></td>
-    <td align="center" width="25%"><img src="./tools/copilot.png" alt="Microsoft Copilot logo" width="66" height="53"><br><b>Microsoft Copilot</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="25%"><img src="./tools/perplexity.png" alt="Perplexity logo" width="66" height="53"><br><b>Perplexity</b></td>
-    <td align="center" width="25%"><img src="./tools/hireez.png" alt="hireEZ logo" width="66" height="53"><br><b>hireEZ</b></td>
-    <td align="center" width="25%"><img src="./tools/seekout.png" alt="SeekOut logo" width="66" height="53"><br><b>SeekOut</b></td>
-    <td align="center" width="25%"><img src="./tools/skillate.png" alt="Skillate logo" width="66" height="53"><br><b>Skillate</b></td>
+    <td align="center" valign="top"><img src="./tools/chatgpt.png" alt="ChatGPT logo" width="56" height="45"><br><sub><b>ChatGPT</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/claude.png" alt="Claude logo" width="56" height="45"><br><sub><b>Claude</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/gemini.png" alt="Gemini logo" width="56" height="45"><br><sub><b>Gemini</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/copilot.png" alt="Microsoft Copilot logo" width="56" height="45"><br><sub><b>MS Copilot</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/perplexity.png" alt="Perplexity logo" width="56" height="45"><br><sub><b>Perplexity</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/hireez.png" alt="hireEZ logo" width="56" height="45"><br><sub><b>hireEZ</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/seekout.png" alt="SeekOut logo" width="56" height="45"><br><sub><b>SeekOut</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/skillate.png" alt="Skillate logo" width="56" height="45"><br><sub><b>Skillate</b></sub></td>
   </tr>
 </table>
 
@@ -162,19 +160,15 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="./tools/hackerrank.png" alt="HackerRank logo" width="66" height="53"><br><b>HackerRank</b></td>
-    <td align="center" width="33%"><img src="./tools/codility.png" alt="Codility logo" width="66" height="53"><br><b>Codility</b></td>
-    <td align="center" width="33%"><img src="./tools/shl.png" alt="SHL logo" width="66" height="53"><br><b>SHL</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><img src="./tools/pymetrics.png" alt="Pymetrics logo" width="66" height="53"><br><b>Pymetrics</b></td>
-    <td align="center" width="33%"><img src="./tools/excel.png" alt="Excel logo" width="66" height="53"><br><b>Excel</b></td>
-    <td align="center" width="33%"><img src="./tools/powerbi.png" alt="Power BI logo" width="66" height="53"><br><b>Power BI</b></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><img src="./tools/hireright.png" alt="HireRight logo" width="66" height="53"><br><b>HireRight</b></td>
-    <td align="center" width="33%"><img src="./tools/goodtime.png" alt="GoodTime logo" width="66" height="53"><br><b>GoodTime</b></td>
-    <td align="center" width="33%"><img src="./tools/calendly.png" alt="Calendly logo" width="66" height="53"><br><b>Calendly</b></td>
+    <td align="center" valign="top"><img src="./tools/hackerrank.png" alt="HackerRank logo" width="56" height="45"><br><sub><b>HackerRank</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/codility.png" alt="Codility logo" width="56" height="45"><br><sub><b>Codility</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/shl.png" alt="SHL logo" width="56" height="45"><br><sub><b>SHL</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/pymetrics.png" alt="Pymetrics logo" width="56" height="45"><br><sub><b>Pymetrics</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/excel.png" alt="Excel logo" width="56" height="45"><br><sub><b>Excel</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/powerbi.png" alt="Power BI logo" width="56" height="45"><br><sub><b>Power BI</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/hireright.png" alt="HireRight logo" width="56" height="45"><br><sub><b>HireRight</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/goodtime.png" alt="GoodTime logo" width="56" height="45"><br><sub><b>GoodTime</b></sub></td>
+    <td align="center" valign="top"><img src="./tools/calendly.png" alt="Calendly logo" width="56" height="45"><br><sub><b>Calendly</b></sub></td>
   </tr>
 </table>
 
@@ -198,6 +192,6 @@ I welcome conversations about technical and GTM hiring, talent acquisition leade
 <a href="https://www.linkedin.com/in/simerarora/"><img src="./contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
 <a href="mailto:simerarora.001@gmail.com"><img src="./contact/email.png" alt="Email" width="138" height="38"></a>
 <a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/"><img src="./contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
-<a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/#contact"><img src="./contact/resume.png" alt="Resume / CV (download via portfolio)" width="138" height="38"></a>
+<a href="https://github.com/simerarora/simerarora/blob/main/Simer-Arora-CV.pdf"><img src="./contact/resume.png" alt="Resume / CV (PDF)" width="138" height="38"></a>
 
 </div>
