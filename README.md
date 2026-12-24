@@ -18,7 +18,7 @@
 ## <img src="./bird.gif" width="30" alt="" /> About Me
 
 <p align="center">
-  <img src="./talent-at-work.gif" width="360" alt="Animated illustration of a talent acquisition professional working on a laptop while candidate, hiring pipeline, task and project cards move around him." />
+  <img src="https://raw.githubusercontent.com/simerarora/simerarora/149d2942ce3abc4ec256511dac0715c2969c25ad/talent-at-work.gif" width="360" alt="Animated Talent Acquisition professional at work" />
 </p>
 
 I'm a Talent Acquisition professional with 9+ years of experience across enterprise technology, financial technology, digital transformation and global recruitment programs. My work spans building talent pipelines for specialist roles, leading recruiting teams and partnering with business leaders on workforce planning and hiring strategy.
