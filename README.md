@@ -105,7 +105,7 @@ I am particularly interested in how **talent intelligence, recruitment analytics
 | **Spectrum** · ION | Inclusive sourcing and diverse talent pipelines. |
 | **RecPRO AI ATS** · Independent project | Developing an ATS prototype with candidate workflows, recruiting analytics, permissions, AI scoring and integration concepts. |
 
-<p align="center"><a href="https://simer-arora-portfolio.simerarora-00001.chatgpt.site/#projects"><b>Explore my detailed project case studies →</b></a></p>
+<p align="center"><a href="https://https://simerarora.github.io//#projects"><b>Explore my detailed project case studies →</b></a></p>
 
 ---
 
