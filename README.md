@@ -8,8 +8,8 @@
 
 <a href="https://www.linkedin.com/in/simerarora/"><img src="./contact/linkedin.png" alt="LinkedIn" width="138" height="38"></a>
 <a href="mailto:simerarora.001@gmail.com"><img src="./contact/email.png" alt="Email" width="138" height="38"></a>
-<a href="https://https://simerarora.github.io//"><img src="./contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
-<a href="https://simerarora.github.io/simerarora/Simer-Arora-CV.pdf"><img src="./contact/resume.png" alt="Resume / CV (PDF)" width="138" height="38"></a>
+<a href="https://simerarora.github.io/"><img src="./contact/portfolio.png" alt="Portfolio" width="138" height="38"></a>
+<a href="https://simerarora.github.io/Simer-Arora-CV.pdf"><img src="./contact/resume.png" alt="Resume / CV (PDF)" width="138" height="38"></a>
 
 </div>
 
